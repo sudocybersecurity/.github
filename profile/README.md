@@ -65,7 +65,7 @@ Open source where possible · Hosted in the Netherlands, under our own managemen
 ## Werken bij Sudo / Careers
 
 Security professional en op zoek naar een volgende stap, of security professionals nodig?
-👉 **[Sudo Professionals](https://sudoprofessionals.nl/?utm_source=github&utm_medium=profile&utm_campaign=org-readme)**
+👉 **[Werken bij Sudo](https://sudo.nl/werken-bij?utm_source=github&utm_medium=profile&utm_campaign=org-readme)**
 
 ## Contact
 
